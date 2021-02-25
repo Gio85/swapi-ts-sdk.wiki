@@ -9,4 +9,6 @@ Examples:
 ```
   const client = ApiClient.getInstance()
   const films = await client.film.list({ search: 'Return of the Jedi' })
+  const filmSchema = await client.film.getSchema()
+  const film = await client.film.read('1')
 ```
