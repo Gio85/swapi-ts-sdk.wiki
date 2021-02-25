@@ -3,3 +3,10 @@ In order to fetch the data, the following methods can be used;
 - `getSchema()` which will return the resource schema
 - `read()` which will return the single resource
 - `list()` which will return the resources list
+
+Examples:  
+
+```
+  const client = ApiClient.getInstance()
+  const films = await client.film.list({ search: 'Return of the Jedi' })
+```
