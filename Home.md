@@ -2,7 +2,7 @@ Welcome to the swapi-ts-sdk wiki!
 
 Bear in mind that this is just a typescript wrapper to [SWAPI](https://github.com/Juriy/swapi)
 
-###Set-up
+### Set-up
 In order to get started with the SDK, you will need to instantiate the client  
 Example `const client = ApiClient.getInstance()`
 
