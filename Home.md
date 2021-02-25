@@ -9,5 +9,7 @@ Bear in mind that this is just a typescript wrapper to [SWAPI](https://github.co
 In order to get started with the SDK, you will need to instantiate the client  
 Example `const client = ApiClient.getInstance()`
 
-Resources
+---
+
+### Resources
 - [Films](https://github.com/Gio85/swapi-ts-sdk/wiki/Films)
