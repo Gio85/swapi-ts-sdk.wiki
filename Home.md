@@ -3,6 +3,9 @@
 Bear in mind that this is just a typescript wrapper to [SWAPI](https://github.com/Juriy/swapi)
 
 ### Set-up
+- Installation 
+ `This section will come as soon as the package will be released on npm`
+- Usage
 In order to get started with the SDK, you will need to instantiate the client  
 Example `const client = ApiClient.getInstance()`
 
