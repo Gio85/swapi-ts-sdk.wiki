@@ -13,3 +13,6 @@ Example `const client = ApiClient.getInstance()`
 
 ### Resources
 - [Films](https://github.com/Gio85/swapi-ts-sdk/wiki/Films)
+- [People](https://github.com/Gio85/swapi-ts-sdk/wiki/People)
+- [Planets](https://github.com/Gio85/swapi-ts-sdk/wiki/Planets)
+
