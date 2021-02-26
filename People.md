@@ -12,6 +12,7 @@ Examples:
   const client = ApiClient.getInstance()
 
   const people = await client.people.list({ search: 'Luke' })
+  const people = await client.people.list({ page: 3 })
   const peopleSchema = await client.people.getSchema()
   const singlePerson = await client.people.read('1')
   const lukeWookie = await client.people.getWookiee('1')
