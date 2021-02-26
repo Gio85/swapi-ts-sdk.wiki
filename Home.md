@@ -15,4 +15,6 @@ Example `const client = ApiClient.getInstance()`
 - [Films](https://github.com/Gio85/swapi-ts-sdk/wiki/Films)
 - [People](https://github.com/Gio85/swapi-ts-sdk/wiki/People)
 - [Planets](https://github.com/Gio85/swapi-ts-sdk/wiki/Planets)
-
+- [Species](https://github.com/Gio85/swapi-ts-sdk/wiki/Species)
+- [Startships](https://github.com/Gio85/swapi-ts-sdk/wiki/Startships)
+- [Vehicles](https://github.com/Gio85/swapi-ts-sdk/wiki/Vehicles)
