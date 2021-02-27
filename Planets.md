@@ -12,7 +12,7 @@ Examples:
   const client = ApiClient.getInstance()
 
   const planets = await client.planets.list({ search: 'Tatooine' })
-  const planet = await client.planets.list({ page: 3 })
+  const planets = await client.planets.list({ page: 3 })
   const planetsSchema = await client.planets.getSchema()
   const singlePlanet = await client.planets.read('1')
   const planetWookie = await client.planets.getWookiee('1')
