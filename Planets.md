@@ -11,9 +11,9 @@ Examples:
   // Get the instance of the client
   const client = ApiClient.getInstance()
 
-  const people = await client.planets.list({ search: 'Tatooine' })
-  const people = await client.planets.list({ page: 3 })
-  const peopleSchema = await client.planets.getSchema()
-  const singlePerson = await client.planets.read('1')
-  const lukeWookie = await client.planets.getWookiee('1')
+  const planets = await client.planets.list({ search: 'Tatooine' })
+  const planet = await client.planets.list({ page: 3 })
+  const planetsSchema = await client.planets.getSchema()
+  const singlePlanet = await client.planets.read('1')
+  const planetWookie = await client.planets.getWookiee('1')
 ```
