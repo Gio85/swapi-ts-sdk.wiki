@@ -1,9 +1,10 @@
 In order to fetch the data, the following methods can be used;
 
-getSchema() which will return the resource schema
-read() which will return the single resource
-list() which will return the resources list
-getWookiee() which will return.. Wookiee!!
+- `getSchema()` which will return the resource schema
+- `read()` which will return the single resource
+- `list()` which will return the resources list
+- `getWookiee()` which will return.. Wookiee!!  
+
 Examples:
 ```
   // Get the instance of the client
