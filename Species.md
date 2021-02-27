@@ -5,7 +5,7 @@ read() which will return the single resource
 list() which will return the resources list
 getWookiee() which will return.. Wookiee!!
 Examples:
-
+```
   // Get the instance of the client
   const client = ApiClient.getInstance()
 
@@ -14,3 +14,4 @@ Examples:
   const speciesSchema = await client.species.getSchema()
   const singleSpecie = await client.species.read('1')
   const speciesWookie = await client.species.getWookiee('1')
+```
